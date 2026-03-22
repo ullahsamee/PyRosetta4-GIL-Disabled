@@ -36,7 +36,7 @@ This is a custom build of PyRosetta4 compiled from the latest [Rosetta source](h
 
 ### 1. Download
 
-Download the wheel from [Release Link]()
+Download the wheel from [Release Link](https://drive.google.com/file/d/1nJLfT1ZYWQJ1EI6a8SGGu9q0H7366dWK/view?usp=drive_link)
 - [SHA256SUMS]()
 ```bash
 190e85c6dbfc4c6b7d01807fbae12f25dd0c1f923230afb8c746bd5157c8ee68
